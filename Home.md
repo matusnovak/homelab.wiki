@@ -1,5 +1,3 @@
-# Homelab - Docs
-
 This is documentation for installing and maintaining your Homelab.
 
 ## Content
